@@ -1,0 +1,17 @@
+.feature-card{
+    background-color:#1f1b3a;
+    color:white;
+    padding:20px;
+    border-radius:15px;
+    width:250px;
+    text-align:center;
+    transition:0.3s;
+}
+
+.feature-card:hover{
+    transform:translateY(-8px);
+}
+
+.feature-card h2{
+    margin-bottom:10px;
+}
